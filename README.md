@@ -78,8 +78,11 @@ resource "human" "xsky" {
 ## My Projects  📁
 
 - **Indian TTS/STT**: text-to-speech and speech-to-text for Indian languages. Work in progress.
+- [**DeskStation**](https://github.com/ag-i/deskstation): a spare Android phone as a desk device: launcher, PC webcam, shortcut deck and desktop manager. Kotlin, Python, Tauri and Vue.
+- [**Music Station**](https://github.com/ag-i/music_station): a YouTube Music hub on an Android TV box, with a web dashboard, HTTP API and Sendspin server. Kotlin.
+- [**Echo Station**](https://github.com/ag-i/echo_station): a self-hosted voice assistant for a rooted Amazon Echo, with no Amazon cloud and no Home Assistant. Python.
 - [**QuotaForge**](https://github.com/ag-i/QuotaLabs): a site where people contribute Google API keys to a community effort to build open-source audio datasets. Runs on Cloudflare Workers and D1.
-- [**Read Aloud**](https://github.com/ag-i/hodu-extensions): a browser extension that reads selected text aloud with OpenAI's text-to-speech API. Built with Vue 3, TypeScript and Vite.
+- [**Read Aloud**](https://github.com/ag-i/read-aloud): a browser extension that reads selected text aloud using any OpenAI-compatible speech API. Built with Vue 3, TypeScript and Vite.
 - [**Homelab**](https://homeserver.co.in): my self-hosted setup at homeserver.co.in.
 - Plus private repos and future projects, going public soon :D
 
