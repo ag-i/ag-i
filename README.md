@@ -18,6 +18,6 @@ Speech-to-text and text-to-speech for Indian languages. Still working on the acc
 
 ### Rules
 
-> I don't rent the cloud. I plug it in.<br>
+> If it boots, it can self-host.<br>
 > If it isn't broken, I haven't opened it yet.<br>
 > It works on my machine. Luckily, they're all mine.
